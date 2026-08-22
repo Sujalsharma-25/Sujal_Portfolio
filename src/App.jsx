@@ -253,7 +253,7 @@ useEffect(() => {
               <div className="section-label"><span>03</span> Selected work</div>
               <h2>Things I've <span>built.</span></h2>
             </div>
-            {/* <p>Replace the demo content below with your real projects. Keep descriptions focused on what you actually built.</p> */}
+           
           </motion.div>
 
           <div className="projects">
